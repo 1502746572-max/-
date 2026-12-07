@@ -1,0 +1,42 @@
+{
+  "client.dll": {
+    "dwEntityList": 27486720,
+    "dwGameEntitySystem": 28694328,
+    "dwGameEntitySystem_highestEntityIndex": 8432,
+    "dwGameRules": 27908144,
+    "dwGlobalVars": 25685120,
+    "dwGlowManager": 27908176,
+    "dwLocalPlayerController": 27820160,
+    "dwLocalPlayerPawn": 25734920,
+    "dwPlantedC4": 27949552,
+    "dwPrediction": 25734560,
+    "dwSensitivity": 27913768,
+    "dwSensitivity_sensitivity": 64,
+    "dwViewMatrix": 27928560,
+    "dwViewRender": 27930624
+  },
+  "engine2.dll": {
+    "dwBuildNumber": 5508068,
+    "dwNetworkGameClient": 5504224,
+    "dwNetworkGameClient_clientTickCount": 872,
+    "dwNetworkGameClient_deltaTick": 636,
+    "dwNetworkGameClient_isBackgroundMap": 2626631,
+    "dwNetworkGameClient_localPlayer": 240,
+    "dwNetworkGameClient_maxClients": 568,
+    "dwNetworkGameClient_serverTickCount": 876,
+    "dwNetworkGameClient_signOnState": 552,
+    "dwWindowHeight": 6436124,
+    "dwWindowWidth": 6436120
+  },
+  "inputsystem.dll": {
+    "dwInputSystem": 231392
+  },
+  "matchmaking.dll": {
+    "dwGameTypes": 1716624,
+    "dwGameTypes_mapName": 288
+  },
+  "soundsystem.dll": {
+    "dwSoundSystem": 3806704,
+    "dwSoundSystem_engineViewData": 124
+  }
+}

@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ImGui">
+      <UniqueIdentifier>{5e1b6625-211c-4d06-b5d3-7eab5fc2e712}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sdk">
+      <UniqueIdentifier>{420446b0-7af2-45eb-be73-eb7013864535}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="menu">
+      <UniqueIdentifier>{62df5b7d-4c01-46af-8332-e9cd21be23e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cheat">
+      <UniqueIdentifier>{66934623-9b3c-4176-be94-32aad9b4ce80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game">
+      <UniqueIdentifier>{5a8cf2d3-51db-498f-85b8-ca37379bff38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ESP">
+      <UniqueIdentifier>{987da81c-b44e-408c-b504-dc76a86d184d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dx11.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_demo.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_draw.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_dx11.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_win32.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_tables.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_widgets.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="menu.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="cheat.cpp">
+      <Filter>cheat</Filter>
+    </ClCompile>
+    <ClCompile Include="game.cpp">
+      <Filter>game</Filter>
+    </ClCompile>
+    <ClCompile Include="ESP.cpp">
+      <Filter>ESP</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="base.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dx11.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_dx11.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_win32.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_internal.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_rectpack.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_textedit.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_truetype.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imconfig.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\client_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\offsets.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\animationsystem_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\buttons.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\engine2_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\host_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\materialsystem2_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\networksystem_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\panorama_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\particles_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\pulse_system_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\rendersystemdx11_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\resourcesystem_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\scenesystem_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\schemasystem_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\server_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\soundsystem_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\vphysics2_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\worldrenderer_dll.hpp">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="offsets.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="menu.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="cheat.h">
+      <Filter>cheat</Filter>
+    </ClInclude>
+    <ClInclude Include="game.h">
+      <Filter>game</Filter>
+    </ClInclude>
+    <ClInclude Include="ESP.h">
+      <Filter>ESP</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="sdk\animationsystem_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\animationsystem_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\animationsystem_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\buttons.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\buttons.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\buttons.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\client_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\client_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\client_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\engine2_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\engine2_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\engine2_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\host_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\host_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\host_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\info.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\interfaces.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\interfaces.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\interfaces.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\materialsystem2_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\materialsystem2_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\materialsystem2_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\networksystem_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\networksystem_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\networksystem_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\offsets.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\offsets.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\offsets.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\panorama_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\panorama_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\panorama_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\particles_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\particles_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\particles_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\pulse_system_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\pulse_system_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\pulse_system_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\rendersystemdx11_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\rendersystemdx11_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\rendersystemdx11_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\resourcesystem_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\resourcesystem_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\resourcesystem_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\scenesystem_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\scenesystem_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\scenesystem_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\schemasystem_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\schemasystem_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\schemasystem_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\server_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\server_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\server_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\soundsystem_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\soundsystem_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\soundsystem_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\vphysics2_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\vphysics2_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\vphysics2_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\worldrenderer_dll.cs">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\worldrenderer_dll.json">
+      <Filter>sdk</Filter>
+    </None>
+    <None Include="sdk\worldrenderer_dll.rs">
+      <Filter>sdk</Filter>
+    </None>
+  </ItemGroup>
+</Project>
